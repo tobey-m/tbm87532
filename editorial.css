@@ -1,0 +1,13 @@
+/* Shared refinement layer; preserve existing hero, gallery and private archive. */
+:root{--editorial-bg:#0b0b0b;--editorial-surface:#101110;--editorial-ink:#ecebe7;--editorial-muted:#a5a59e;--editorial-line:#383a36;--editorial-accent:#c9c4b8}
+.editorial-collection{min-height:0;padding:88px 20px;background:var(--editorial-bg);border-top:1px solid var(--editorial-line);color:var(--editorial-ink)}
+.editorial-collection:nth-of-type(even){background:var(--editorial-surface)}
+.collection-eyebrow{font-size:11px;letter-spacing:.18em;color:var(--editorial-muted);margin:0 0 15px}
+.editorial-collection h2,.collection-title{font-size:clamp(34px,6vw,64px);font-weight:500;letter-spacing:-.06em;line-height:1.05;margin:0 0 12px}
+.collection-tagline,.collection-note{font-size:14px;color:var(--editorial-muted);line-height:1.7;margin:0 0 24px}
+.collection-note{margin-top:24px}.collection-note a{color:var(--editorial-ink);text-decoration:none;border-bottom:1px solid var(--editorial-line)}
+.collection-nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin:20px 0 28px}.collection-nav a{font-size:12px;color:var(--editorial-muted);text-decoration:none;border-bottom:1px solid transparent;padding:5px 0}.collection-nav a:hover,.collection-nav a:focus-visible{color:var(--editorial-ink);border-color:var(--editorial-accent)}
+.collection-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--editorial-line);gap:0 24px}.collection-list article{padding:22px 0;border-bottom:1px solid var(--editorial-line)}.collection-list h3{font-size:clamp(19px,3vw,28px);font-weight:500;line-height:1.25;letter-spacing:-.035em}.collection-list p{font-size:14px;color:var(--editorial-muted);margin-top:8px}.collection-list .collection-eyebrow{display:block;margin-bottom:8px}
+.social-card .s-btn{background:transparent;color:var(--editorial-ink);border:1px solid var(--editorial-line);border-radius:0}.social-card .s-btn:hover{background:var(--editorial-ink);color:var(--editorial-bg)}
+.gallery-section,.showcase-section,.social-section,.trail-section{min-height:0;padding-top:88px;padding-bottom:88px}.trail-section .container{max-width:1100px;padding:0}
+@media(max-width:600px){.editorial-collection,.gallery-section,.showcase-section,.social-section,.trail-section{padding:56px 20px}.collection-list{grid-template-columns:1fr}.collection-nav{gap:8px 14px}.collection-nav a{font-size:11px}}

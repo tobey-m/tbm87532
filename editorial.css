@@ -70,3 +70,10 @@
 .embedded-reader .reader>.quiet-link:first-child{display:none}
 @media(min-width:760px){#gallery .gallery-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){#reader-overlay[open]{animation:none}}
+
+.currently-note{margin:0 0 18px}.currently-note .collection-eyebrow{margin-bottom:5px}.currently-note p:last-child{font-size:.78rem;color:var(--editorial-muted)}
+.archive-selection{padding:36px 20px 12px}.archive-selection .recipe-row{border-top:1px solid var(--editorial-line);grid-template-columns:64px minmax(0,1fr) 24px}
+.reader [hidden]{display:none!important}
+.reader .recipe-photo-note{font-size:.78rem}
+#gallery .gallery-item:focus-visible{outline:2px solid var(--editorial-accent);outline-offset:3px}
+@media(max-width:600px){.archive-selection{padding:24px 20px 0}}

@@ -13,7 +13,7 @@
     dialog.showModal();document.body.style.overflow='hidden';
     history.pushState({...history.state,tbmReader:true},'',location.href);
   });
-  function closeReader(){if(!dialog.open||closing)return;closing=true;dialog.close();if(history.state?.tbmReader)history.back();}
+  function closeReader(){if(!dialog.open||closing)return;closing=true;if(history.state?.tbmReader){history.back();}else{dialog.close();}}
   back.addEventListener('click',closeReader);
   dialog.addEventListener('cancel',e=>{e.preventDefault();closeReader();});
   window.addEventListener('popstate',()=>{if(dialog.open)dialog.close();});

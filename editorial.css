@@ -31,3 +31,24 @@
 .quiet-motion-ready [data-quiet-reveal].quiet-visible{opacity:1;transform:translateY(0)}
 @media(max-width:600px){.quiet-cover{grid-template-columns:1fr;gap:8px;min-height:0}.quiet-graphic{max-width:280px}.quiet-copy h2{font-size:clamp(32px,8vw,48px)}.quiet-details{margin-top:12px}}
 @media(prefers-reduced-motion:reduce){.quiet-motion-ready [data-quiet-reveal]{opacity:1!important;transform:none!important;transition:none!important}.quiet-graphic,.quiet-graphic .quiet-rotor{transform:none!important}}
+
+/* Social navigation and shared long-form reader */
+.social-card .btn-group{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.social-card .s-btn.quiet-social{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;min-width:132px;background:transparent;color:var(--white);border:1px solid var(--editorial-line);border-radius:0;font:inherit;font-size:.85rem;padding:12px 16px}
+.social-card .s-btn.quiet-social:hover,.social-card .s-btn.quiet-social:focus-visible{background:var(--white);color:var(--dark)}
+.quiet-social .showcase-arrow{position:relative;flex:0 0 18px;color:inherit}
+.reader{max-width:960px;margin:auto;padding:clamp(30px,6vw,76px) 24px 80px;animation:reader-in .55s ease both}
+.reader h1{font-size:clamp(42px,8vw,92px);line-height:1.03;letter-spacing:-.06em;margin:32px 0 16px;font-weight:500}
+.reader h2{font-size:clamp(24px,4vw,40px);letter-spacing:-.04em;font-weight:500;margin:40px 0 16px}
+.reader p,.reader li{line-height:1.8;color:var(--editorial-muted)}
+.reader a{color:inherit}.reader .quiet-link{margin-bottom:22px}
+.reader article{border-top:1px solid var(--editorial-line);padding:22px 0}
+.reader article h3{font-weight:500;font-size:clamp(20px,3vw,28px);margin-bottom:8px}
+.reader ul,.reader ol{padding-left:22px;margin:10px 0}
+.reader details{border-top:1px solid var(--editorial-line);padding:16px 0}
+.reader summary{cursor:pointer;font-size:1.1rem;padding:8px 0}
+.reader details h3{font-size:1rem;margin-top:20px}
+.reader .recipe-status{font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+@keyframes reader-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.reader{animation:none}}
+@media print{body{background:#fff!important;color:#141414!important}.reader{padding:0;max-width:none;animation:none}.reader p,.reader li{color:#333}.reader a{color:#141414}.reader .quiet-link,.reader .no-print{display:none}.reader article{break-inside:avoid}}

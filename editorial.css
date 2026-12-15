@@ -77,3 +77,18 @@
 .reader .recipe-photo-note{font-size:.78rem}
 #gallery .gallery-item:focus-visible{outline:2px solid var(--editorial-accent);outline-offset:3px}
 @media(max-width:600px){.archive-selection{padding:24px 20px 0}}
+
+/* Final polish — original typography and icon geometry remain unchanged. */
+#reader-loading{position:absolute;inset:75px 0 0;display:grid;place-items:center;pointer-events:none;font-size:.8rem;letter-spacing:.08em;color:var(--editorial-muted)}
+#reader-loading[hidden]{display:none!important}
+#reader-frame{opacity:1;transition:opacity .24s ease}
+#reader-frame.reader-pending{opacity:0}
+.reader-overlay-header{flex-shrink:0;min-height:58px;background:var(--dark)}
+.reader-overlay-header .album-back{min-height:44px;min-width:64px}
+#reader-label{overflow-wrap:anywhere;text-align:right}
+.reader{overflow-wrap:anywhere}
+.album-view{overscroll-behavior:contain}
+.album-view.active{animation:reader-in .3s ease both}
+.gallery-item:focus-visible,.album-back:focus-visible,.lb-close:focus-visible,.lb-prev:focus-visible,.lb-next:focus-visible{outline:2px solid var(--editorial-accent);outline-offset:3px}
+@media(max-width:600px){.reader-overlay-header{padding:8px 18px;padding-top:max(8px,env(safe-area-inset-top));padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}.reader{padding-bottom:max(64px,env(safe-area-inset-bottom))}.recipe-row{grid-template-columns:38px minmax(0,1fr) 24px}.social-card .btn-group{gap:8px}.social-card .s-btn.quiet-social{min-width:0;gap:14px}}
+@media(prefers-reduced-motion:reduce){#reader-frame{transition:none}.album-view.active{animation:none}}

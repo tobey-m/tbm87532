@@ -9,6 +9,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <meta name="theme-color" content="#0b0b0b">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="description" content="A personal archive of photography, music, running, design and everyday food.">
+    <meta property="og:title" content="tbm. | personal archive">
+    <meta property="og:description" content="Photography, music, running, design and everyday food.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tobey-m.github.io/tbm87532/">
+    <meta name="twitter:card" content="summary">
     <script>
       // On a fresh visit, always start at Home. Preserve intentional #section links.
       if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -26,7 +33,7 @@
     <link rel="stylesheet" href="style.css?v=20261105f">
     <link rel="stylesheet" href="gallery-v2.css?v=20261105-live">
     <link rel="stylesheet" href="trail-profile.css?v=20261105b">
-    <link rel="stylesheet" href="editorial.css?v=quiet05">
+    <link rel="stylesheet" href="editorial.css?v=quiet06">
 </head>
 <body>
 
@@ -95,9 +102,9 @@
 
     <!-- Lightbox -->
     <div id="lightbox" onclick="closeLightboxOnBg(event)">
-        <button class="lb-close" onclick="closeLightbox()"><i class="fas fa-times"></i></button>
-        <button class="lb-prev"  onclick="shiftLightbox(-1)"><i class="fas fa-chevron-left"></i></button>
-        <button class="lb-next"  onclick="shiftLightbox(1)"><i class="fas fa-chevron-right"></i></button>
+        <button class="lb-close" aria-label="Close photo" onclick="closeLightbox()"><i class="fas fa-times"></i></button>
+        <button class="lb-prev" aria-label="Previous photo" onclick="shiftLightbox(-1)"><i class="fas fa-chevron-left"></i></button>
+        <button class="lb-next" aria-label="Next photo" onclick="shiftLightbox(1)"><i class="fas fa-chevron-right"></i></button>
         <div class="lb-inner">
             <img id="lb-img" src="" alt="">
             <div class="lb-caption">
@@ -194,7 +201,7 @@
         // ===== GALLERY: robust paths, predictable loading and retries =====
         const grid = document.getElementById('gallery-grid');
         const imageUrl = (path) => encodeURI(path).replace(/#/g, '%23');
-        const placeholder = imageUrl('images/tobey.r.png');
+        const placeholder = imageUrl('favicon.svg');
         const setImage = (img, path, priority = false) => {
             const src = imageUrl(path);
             img.alt = img.alt || 'Gallery photo';
@@ -382,7 +389,7 @@
     })();
     </script>
 
-<dialog id="reader-overlay" aria-label="Collection reader"><div class="reader-overlay-header"><button type="button" class="album-back" id="reader-back"><i class="fas fa-arrow-left" aria-hidden="true"></i> back</button><span id="reader-label"></span></div><iframe id="reader-frame" title="Collection reader"></iframe></dialog>
-<script src="quiet-motion.js" defer></script><script src="reader-overlay.js" defer></script>
+<dialog id="reader-overlay" aria-label="Collection reader"><div class="reader-overlay-header"><button type="button" class="album-back" id="reader-back"><i class="fas fa-arrow-left" aria-hidden="true"></i> back</button><span id="reader-label"></span></div><div id="reader-loading" role="status" hidden>loading…</div><iframe id="reader-frame" title="Collection reader"></iframe></dialog>
+<script src="quiet-motion.js" defer></script><script src="reader-overlay.js?v=quiet06" defer></script>
 </body>
 </html>

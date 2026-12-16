@@ -2,7 +2,7 @@
 (() => {
   const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n;};
   const str=v=>typeof v==='string';
-  const safeUrl=(value,local=false)=>{try{const u=new URL(value,document.baseURI);return u.protocol==='https:'||(local&&u.origin===location.origin&&['http:','https:'].includes(u.protocol))?u.href:'';}catch{return '';}};
+  const safeUrl=(value,local=false)=>{if(typeof value!=='string'||!value.trim())return '';try{const u=new URL(value,document.baseURI);return u.protocol==='https:'||(local&&u.origin===location.origin&&['http:','https:'].includes(u.protocol))?u.href:'';}catch{return '';}};
   const arrow=()=>{const n=el('span','showcase-arrow');n.setAttribute('aria-hidden','true');return n;};
   const load=async(name)=>{const r=await fetch(new URL('content/'+name+'.json',document.baseURI),{cache:'no-cache'});if(!r.ok)throw Error('Content unavailable');const d=await r.json();if(!Array.isArray(d)||!d.length)throw Error('Invalid content');return d;};
   async function artists(){

@@ -1,0 +1,127 @@
+[
+  {
+    "id": "recipe-1",
+    "title": "001 / Garlic Butter Fried Rice",
+    "status": "House recipe · quantities not yet standardized",
+    "ingredients": [
+      "Fresh rice",
+      "2 eggs",
+      "garlic",
+      "oil",
+      "unsalted butter",
+      "oyster sauce",
+      "shoyu",
+      "Japanese soy sauce",
+      "white and black pepper",
+      "a little sugar."
+    ],
+    "method": "Aerate freshly cooked rice. Heat the pan, reduce heat for oil, butter and garlic. Add eggs, then rice while eggs are slightly wet. Toss over higher heat. Push rice aside and add sauces to the hot center in sequence. Season and finish with butter.",
+    "notes": "Next trial: slightly less soy sauce and scallions. Exact sauce quantities are not yet established."
+  },
+  {
+    "id": "recipe-2",
+    "title": "002 / Bacon & Dried Chili Spaghetti",
+    "status": "Trial recipe · two portions",
+    "ingredients": [
+      "150 g pasta",
+      "100 g bacon",
+      "6–8 garlic cloves",
+      "4–5 dried chilies",
+      "¼ onion",
+      "Chinese kale",
+      "60–75 ml pasta water",
+      "salt and black pepper."
+    ],
+    "method": "Cook pasta. Render bacon; sauté sliced garlic, onion and chilies in the fat. Add kale stalks, pasta and pasta water; toss until glossy. Add leaves near the end, season and serve.",
+    "notes": "Optional 3–5 g butter; no cheese or soy sauce for this trial."
+  },
+  {
+    "id": "recipe-3",
+    "title": "003 / Sweet Ginger Marinade",
+    "status": "Trial · 300 g meat",
+    "ingredients": [
+      "2 tsp shoyu",
+      "1 tsp oyster sauce",
+      "1 tbsp mirin",
+      "1 tbsp cooking sake",
+      "1 tsp sugar",
+      "¼ tsp ginger powder",
+      "2 garlic cloves",
+      "½ tsp sesame oil",
+      "white pepper."
+    ],
+    "method": "Mix and refrigerate with pork or chicken. Cook thoroughly. Reserve any glaze separately before adding raw meat.",
+    "notes": "Target: sweet first, salty following."
+  },
+  {
+    "id": "recipe-4",
+    "title": "004 / Dry Minced Pork Kra Pao",
+    "status": "Trial · 250 g pork",
+    "ingredients": [
+      "250 g minced pork",
+      "12 g garlic",
+      "4–6 fresh chilies",
+      "3–4 dried chilies",
+      "20–25 g basil",
+      "1½ tsp fish sauce",
+      "2 tsp oyster sauce",
+      "½ tsp soy sauce",
+      "½ tsp sugar."
+    ],
+    "method": "Brown pork first; break it into small loose pieces. Add aromatics and sauces, toss over heat until dry. Finish with basil.",
+    "notes": "No added water; avoid turning pork into paste."
+  },
+  {
+    "id": "recipe-5",
+    "title": "005 / Crispy Pork & Fish Sauce Glaze",
+    "status": "Trial · 250 g pork",
+    "ingredients": [
+      "250 g minced pork",
+      "25 g crispy flour",
+      "10 g rice flour",
+      "5 g garlic",
+      "⅛ tsp ginger powder",
+      "¼ tsp white pepper",
+      "1–2 tbsp cold water. Glaze: 2 tsp fish sauce",
+      "2 tsp sugar",
+      "1 tbsp water."
+    ],
+    "method": "Mix pork and coating. Fry small pieces at 170–175°C until cooked through (ground pork at least 71°C). Reduce glaze separately and toss lightly.",
+    "notes": "Thin glaze, crisp texture."
+  },
+  {
+    "id": "recipe-6",
+    "title": "006 / Pork Belly & Egg Donburi",
+    "status": "Trial · two portions",
+    "ingredients": [
+      "200–250 g pork belly",
+      "3 eggs",
+      "½ onion",
+      "120 ml water",
+      "1 tbsp each shoyu",
+      "mirin and sake",
+      "2 tsp sugar",
+      "¼ tsp dashi",
+      "⅛ tsp ginger powder."
+    ],
+    "method": "Mix sauce first. Simmer onion and pork until fully cooked. Add beaten egg in two pours and cook to desired safe doneness.",
+    "notes": "One soy sauce; no oyster sauce. Aim for a sweeter, softer balance."
+  },
+  {
+    "id": "recipe-7",
+    "title": "007 / Chicken Katsu",
+    "status": "Trial · 300 g chicken",
+    "ingredients": [
+      "300 g boneless thigh",
+      "¼ tsp salt",
+      "½ tsp sugar",
+      "2 tsp sake",
+      "⅛ tsp ginger powder",
+      "white pepper",
+      "flour",
+      "egg and panko."
+    ],
+    "method": "Season chicken. Coat in flour, egg and panko. Fry at 165–175°C until the center reaches at least 74°C; drain on a rack.",
+    "notes": "Focus on even browning and oil-temperature control."
+  }
+]

@@ -1,0 +1,105 @@
+[
+  {
+    "date": "09 AUG 2025",
+    "event": "CM6 / CM2",
+    "metrics": {
+      "DISTANCE": "39.2 km",
+      "ELEVATION": "+2,572 m",
+      "FINISH TIME": "06:25:08",
+      "RANK": "#27"
+    },
+    "image": "",
+    "notes": ""
+  },
+  {
+    "date": "03 AUG 2024",
+    "event": "CM6 / CM3",
+    "metrics": {
+      "DISTANCE": "59.5 km",
+      "ELEVATION": "+3,610 m",
+      "FINISH TIME": "09:36:51",
+      "RANK": "#17"
+    },
+    "image": "",
+    "notes": ""
+  },
+  {
+    "date": "2024",
+    "event": "Phayao Lake / 30K",
+    "metrics": {
+      "DISTANCE": "30K",
+      "FINISH TIME": "02:14:31",
+      "RANK": "#7"
+    },
+    "image": "",
+    "notes": "Race category as listed in the CV; exact date not supplied."
+  },
+  {
+    "date": "07 OCT 2023",
+    "event": "Trans Jeju / JEJU50",
+    "metrics": {
+      "DISTANCE": "52.8 km",
+      "ELEVATION": "+2,015 m",
+      "FINISH TIME": "07:03:35",
+      "RANK": "#87"
+    },
+    "image": "",
+    "notes": ""
+  },
+  {
+    "date": "29 JAN 2023",
+    "event": "Pha Kan Trail / 15K",
+    "metrics": {
+      "DISTANCE": "15K",
+      "FINISH TIME": "01:23:22",
+      "RANK": "#1"
+    },
+    "image": "images/lovethings/phakan15k-2023-overall.JPG",
+    "notes": "Date from event photograph; race category as listed."
+  },
+  {
+    "date": "14 JAN 2023",
+    "event": "LKL-DMT / DMT37",
+    "metrics": {
+      "FINISH TIME": "06:50:02",
+      "RANK": "#4"
+    },
+    "image": "images/lovethings/dmt40-2023-4th%20overall.jpg",
+    "notes": "Distance and elevation not verified."
+  },
+  {
+    "date": "10 DEC 2022",
+    "event": "Doi Inthanon / PAGODA50",
+    "metrics": {
+      "DISTANCE": "54.1 km",
+      "ELEVATION": "+3,140 m",
+      "FINISH TIME": "09:50:27",
+      "RANK": "#144"
+    },
+    "image": "images/lovethings/pagoda50-2022.JPG",
+    "notes": "Original CV: 09:50:27. Journeys slide: 09:50:47. Official finish time not yet confirmed."
+  },
+  {
+    "date": "2022",
+    "event": "Mae Moh Cross Country",
+    "metrics": {
+      "DISTANCE": "11.3 km",
+      "FINISH TIME": "00:57:11",
+      "RANK": "#2"
+    },
+    "image": "",
+    "notes": "Male category, as shown on the award photograph; exact date not confirmed."
+  },
+  {
+    "date": "27 NOV 2021",
+    "event": "CM6 / CM2",
+    "metrics": {
+      "DISTANCE": "42.5 km",
+      "ELEVATION": "+2,260 m",
+      "FINISH TIME": "06:27:52",
+      "RANK": "#11"
+    },
+    "image": "",
+    "notes": ""
+  }
+]

@@ -9,7 +9,7 @@ test('collection navigation and return',async({page})=>{
     await link.click();await expect(page.locator('[data-page-back]')).toBeVisible();
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
     await page.locator('[data-page-back]').click();await expect(page.locator('#home')).toBeAttached();
-    await expect.poll(()=>page.evaluate(()=>Math.abs(scrollY-y))).toBeLessThan(160);
+    await expect.poll(()=>page.evaluate(expectedY=>Math.abs(scrollY-expectedY),y)).toBeLessThan(160);
   }
 });
 test('artist list, square cards and back',async({page})=>{

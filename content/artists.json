@@ -1,0 +1,166 @@
+[
+  {
+    "id": 0,
+    "name": "Ginger Root",
+    "tracks": [
+      "Mahjong Room",
+      "City Slicker",
+      "Friend"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e028e9876be6bd512f0ff86de9e",
+    "source": "https://i.scdn.co/image/ab67616d00001e028e9876be6bd512f0ff86de9e",
+    "wide": true
+  },
+  {
+    "id": 1,
+    "name": "Men I Trust",
+    "tracks": [
+      "I Hope to Be Around",
+      "Numb",
+      "Show Me How"
+    ],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeI9ZGuec5LhRSP7Hjcui4bUrQJJVLtx7zYKF1Mc2oXW3dVbAvM_wMbxs&s=10",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeI9ZGuec5LhRSP7Hjcui4bUrQJJVLtx7zYKF1Mc2oXW3dVbAvM_wMbxs&s=10",
+    "wide": false
+  },
+  {
+    "id": 2,
+    "name": "Yerin Baek",
+    "tracks": [
+      "Bye Bye My Blue",
+      "Square (2017)"
+    ],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbtwPDtI4PS1DbXCsUXE-RhJKNqh0Ub5L05yysXcRWp73mHKsaeAik0Ktj&s=10",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbtwPDtI4PS1DbXCsUXE-RhJKNqh0Ub5L05yysXcRWp73mHKsaeAik0Ktj&s=10",
+    "wide": false
+  },
+  {
+    "id": 3,
+    "name": "Summer Salt",
+    "tracks": [
+      "Fire Flower",
+      "Driving to Hawaii",
+      "Another Piece of the Cake"
+    ],
+    "image": "https://media.hoshilive.com/artists/artist_summersalt/profile_c0bbd3d4ee1795ae_1280w.webp",
+    "source": "https://media.hoshilive.com/artists/artist_summersalt/profile_c0bbd3d4ee1795ae_1280w.webp",
+    "wide": false
+  },
+  {
+    "id": 4,
+    "name": "SUKID458",
+    "tracks": [
+      "เพราะเธอ",
+      "ปลาน้อย",
+      "Lemon Soda"
+    ],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHVwv7qwgk7bgQbtxjOI_QVimHyVmnqdbGoCt4Z-e8p8uqY_PtMoQUQx4&s=10",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHVwv7qwgk7bgQbtxjOI_QVimHyVmnqdbGoCt4Z-e8p8uqY_PtMoQUQx4&s=10",
+    "wide": false
+  },
+  {
+    "id": 5,
+    "name": "92914",
+    "tracks": [
+      "Koh",
+      "Miss the Time",
+      "Someday"
+    ],
+    "image": "https://f4.bcbits.com/img/a1057356846_10.jpg",
+    "source": "https://f4.bcbits.com/img/a1057356846_10.jpg",
+    "wide": false
+  },
+  {
+    "id": 6,
+    "name": "JANNABI",
+    "tracks": [
+      "for lovers who hesitate",
+      "She",
+      "A thought on an autumn night"
+    ],
+    "image": "https://i.scdn.co/image/ab6761610000e5eb776565cc2d97c46f4d000134",
+    "source": "https://i.scdn.co/image/ab6761610000e5eb776565cc2d97c46f4d000134",
+    "wide": true
+  },
+  {
+    "id": 7,
+    "name": "Mac DeMarco",
+    "tracks": [
+      "No Other Heart",
+      "Heart to Heart"
+    ],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUtpJOafScx4JAPb1-TteY8fjYvA4ilx_kCyaNSPm7Z-gZtI3b1v8IIMA&s=10",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUtpJOafScx4JAPb1-TteY8fjYvA4ilx_kCyaNSPm7Z-gZtI3b1v8IIMA&s=10",
+    "wide": false
+  },
+  {
+    "id": 8,
+    "name": "Death of a Salesman",
+    "tracks": [
+      "เรือชูชีพ",
+      "เหม่อ"
+    ],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwpoSvho6l4H6KqwadjBeVF18nhphhuN0GSej1XitaZPnSGeoLAWc4eSQ&s=10",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwpoSvho6l4H6KqwadjBeVF18nhphhuN0GSej1XitaZPnSGeoLAWc4eSQ&s=10",
+    "wide": false
+  },
+  {
+    "id": 9,
+    "name": "Yellow Fang",
+    "tracks": [
+      "เก็บผ้า",
+      "ไม่ได้ใจร้าย",
+      "แค่เพียง"
+    ],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdnooh5FvJNXeV-JgaS8IHzMtHElh7CoLWT9IsQHULJi0OSfzp38rnc1iy&s=10",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdnooh5FvJNXeV-JgaS8IHzMtHElh7CoLWT9IsQHULJi0OSfzp38rnc1iy&s=10",
+    "wide": false
+  },
+  {
+    "id": 10,
+    "name": "damdamgugu",
+    "tracks": [
+      "Rape Flower",
+      "Slow Dance",
+      "If Anything"
+    ],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYtGCTQdgHhB34i80-m2m_EJXBX4jO-7iUVGSHGtTn1N_mqBKQkHKTdHU&s=10",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYtGCTQdgHhB34i80-m2m_EJXBX4jO-7iUVGSHGtTn1N_mqBKQkHKTdHU&s=10",
+    "wide": false
+  },
+  {
+    "id": 11,
+    "name": "Rex Orange County",
+    "tracks": [
+      "Sunflower",
+      "A Song About Being Sad"
+    ],
+    "image": "https://yt3.googleusercontent.com/68vFJtbYtO0QvfXTNgrk793YC0T-aOiAv_KcihDhl9V39i5XOVDoDCRtOEMIkKlRb8n1EhWg5g=s900-c-k-c0x00ffffff-no-rj",
+    "source": "https://yt3.googleusercontent.com/68vFJtbYtO0QvfXTNgrk793YC0T-aOiAv_KcihDhl9V39i5XOVDoDCRtOEMIkKlRb8n1EhWg5g=s900-c-k-c0x00ffffff-no-rj",
+    "wide": false
+  },
+  {
+    "id": 12,
+    "name": "Sunset Rollercoaster",
+    "tracks": [
+      "My Jinji",
+      "Let There Be Light Again",
+      "Jellyfish"
+    ],
+    "image": "https://static.wixstatic.com/media/5f2f0d_a5c9edd6c22e431a8cc53eeedae23c5f~mv2.jpg/v1/fill/w_700%2Ch_700%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/5f2f0d_a5c9edd6c22e431a8cc53eeedae23c5f~mv2.jpg",
+    "source": "https://www.bigromanticrecords.com/single-post/sunsetrollercoaster_softstorm_preview",
+    "wide": true
+  },
+  {
+    "id": 13,
+    "name": "YONLAPA",
+    "tracks": [
+      "Sunday Gloaming",
+      "Little Faster",
+      "Sweetest Cure"
+    ],
+    "image": "https://www.matichonweekly.com/wp-content/uploads/2024/12/unnamed.jpg",
+    "source": "https://www.matichonweekly.com/wp-content/uploads/2024/12/unnamed.jpg",
+    "wide": false
+  }
+]

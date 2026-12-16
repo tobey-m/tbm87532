@@ -323,6 +323,7 @@
         }
 
         window.closeAlbum = function () {
+            window.closeLightbox();
             document.getElementById('album-view').classList.remove('active');
             document.body.style.overflow = '';
         };
@@ -390,6 +391,6 @@
     </script>
 
 <dialog id="reader-overlay" aria-label="Collection reader"><div class="reader-overlay-header"><button type="button" class="album-back" id="reader-back"><i class="fas fa-arrow-left" aria-hidden="true"></i> back</button><span id="reader-label"></span></div><div id="reader-loading" role="status" hidden>loading…</div><iframe id="reader-frame" title="Collection reader"></iframe></dialog>
-<script src="quiet-motion.js" defer></script><script src="reader-overlay.js?v=quiet06" defer></script>
+<script src="quiet-motion.js" defer></script><script src="reader-overlay.js?v=backfix01" defer></script>
 </body>
 </html>

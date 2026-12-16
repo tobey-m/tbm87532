@@ -32,3 +32,21 @@ test('race records and studio drafts',async({page})=>{
 test('gallery closes without scroll lock',async({page})=>{
   await page.goto(home);await page.locator('#gallery-grid .gallery-item').first().click();await expect(page.locator('#album-view')).toHaveClass(/active/);await page.locator('.album-back').first().click();await expect(page.locator('#album-view')).not.toHaveClass(/active/);await expect.poll(()=>page.evaluate(()=>document.body.style.overflow)).not.toBe('hidden');
 });
+test('editorial homepage rhythm, image and responsive geometry',async({page})=>{
+  await page.goto(home);
+  await expect(page.locator('#home-music-count')).toHaveText('14 artists / 38 tracks');
+  const photo=page.locator('.rhythm-run-photo img');
+  await photo.scrollIntoViewIfNeeded();
+  await expect.poll(()=>photo.evaluate(img=>img.complete&&img.naturalWidth===1450)).toBeTruthy();
+  for(const width of [320,390,768,1440]){
+    await page.setViewportSize({width,height:844});
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
+    const cover=await page.locator('.rhythm-sleeve').boundingBox();
+    expect(Math.abs(cover.width-cover.height)).toBeLessThan(2);
+    const box=await photo.boundingBox();
+    expect(Math.abs(box.width/box.height-(width<=760?4/3:2.05))).toBeLessThan(.05);
+  }
+  await expect(page.locator('#gallery-grid .gallery-item')).toHaveCount(4);
+  await expect(page.locator('#tobeyskitchen .recipe-row')).toHaveCount(7);
+  await expect(page.locator('#trail .quiet-details')).toBeAttached();
+});

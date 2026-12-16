@@ -34,7 +34,21 @@
     const data=await load('recipes');
     if(!data.every(a=>/^recipe-\d+$/.test(a.id)&&str(a.title)&&str(a.status)&&Array.isArray(a.ingredients)&&a.ingredients.every(str)&&str(a.method)&&str(a.notes))||new Set(data.map(a=>a.id)).size!==data.length)throw Error('Invalid recipe data');
     const home=document.querySelector('.recipe-index');
-    if(home){const f=document.createDocumentFragment();data.forEach((a,i)=>{const link=el('a','recipe-row');link.href='kitchen.html#'+a.id;link.dataset.collection='tobeyskitchen';link.append(el('span','collection-eyebrow',String(i+1).padStart(3,'0')+' /'),el('span','',a.title.replace(/^\d+ \/ /,'')),arrow());f.append(link);});home.replaceChildren(f);return;}
+    if(home){
+      // Preserve existing anchor nodes so a user cannot lose a tap/focus during a JSON refresh.
+      const current=[...home.querySelectorAll('a.recipe-row')];
+      const labels=data.map((a,i)=>({href:'kitchen.html#'+a.id,n:String(i+1).padStart(3,'0')+' /',title:a.title.replace(/^\d+ \/ /,'')}));
+      if(current.length===labels.length&&current.every((a,i)=>a.getAttribute('href')===labels[i].href&&a.children[1]?.textContent===labels[i].title))return;
+      const byHref=new Map(current.map(a=>[a.getAttribute('href'),a]));
+      for(const [i,v] of labels.entries()){
+        let link=byHref.get(v.href);
+        if(!link){link=el('a','recipe-row');link.href=v.href;link.dataset.collection='tobeyskitchen';link.append(el('span','collection-eyebrow',v.n),el('span','',v.title),arrow());}
+        else{link.children[0].textContent=v.n;link.children[1].textContent=v.title;}
+        if(home.children[i]!==link)home.insertBefore(link,home.children[i]||null);
+        byHref.delete(v.href);
+      }
+      byHref.forEach(link=>link.remove());return;
+    }
     const old=[...document.querySelectorAll('.recipe-entry')];if(!old.length)return;
     const f=document.createDocumentFragment();data.forEach(a=>{const article=el('article','recipe-entry');article.id=a.id;const list=el('ul','ingredients-list');a.ingredients.forEach(v=>list.append(el('li','',v)));article.append(el('h2','',a.title),el('p','recipe-status',a.status),el('h3','','ingredients.'),list,el('h3','','method.'),el('p','',a.method),el('h3','','notes.'),el('p','',a.notes));f.append(article);});old[0].before(f);old.forEach(e=>e.remove());recipeSelect();
   }
@@ -44,6 +58,8 @@
     const f=document.createDocumentFragment();data.forEach(a=>{const item=el('article','race-entry'),body=el('div','race-content'),metrics=el('div','race-metrics');body.append(el('h3','',a.event));if(a.image){const src=safeUrl(a.image,true);if(src){const img=el('img','race-photo');img.src=src;img.alt=a.event+' archive photograph';img.loading='lazy';img.decoding='async';img.addEventListener('error',()=>img.hidden=true);body.append(img);}}Object.entries(a.metrics).forEach(([label,value])=>{const m=el('div');m.append(el('small','',label),el('strong','',value));metrics.append(m);});body.append(metrics);if(a.notes)body.append(el('p','race-note',a.notes));item.append(el('span','race-year',a.date),body);f.append(item);});root.replaceChildren(f);const heading=root.previousElementSibling?.querySelector('.collection-eyebrow');if(heading)heading.textContent=data.length+' SELECTED RESULTS';
   }
   if(document.querySelector('.record-grid'))artists().catch(()=>{});
+  const homeMusic=document.getElementById('home-music-count');
+  if(homeMusic)load('artists').then(data=>{if(data.every(a=>Array.isArray(a.tracks)))homeMusic.textContent=data.length+' artists / '+data.reduce((n,a)=>n+a.tracks.length,0)+' tracks';}).catch(()=>{});
   if(document.querySelector('.recipe-entry')){recipeSelect();window.addEventListener('hashchange',recipeSelect);}
   if(document.querySelector('.recipe-entry,.recipe-index'))recipes().catch(()=>{});
   if(document.querySelector('.race-timeline'))races().catch(()=>{});

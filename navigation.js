@@ -15,6 +15,6 @@
   if(back)back.addEventListener('click',e=>{
     const v=read();
     if(!v||v.to!==location.pathname)return;
-    try{const u=new URL(v.from);if(u.origin!==location.origin||!u.pathname.startsWith(base.pathname))return;e.preventDefault();location.assign(u.href);}catch{}
+    try{const u=new URL(v.from);if(u.origin!==location.origin||!u.pathname.startsWith(base.pathname))return;e.preventDefault();if(document.referrer===u.href&&history.length>1){history.back();}else{location.replace(u.href);}}catch{}
   });
 })();

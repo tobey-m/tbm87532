@@ -1,0 +1,25 @@
+name: Site regression
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock @playwright/test@1.56.1
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 &
+          npx playwright test tests/regression.spec.js --browser=${{ matrix.browser }} --workers=1
